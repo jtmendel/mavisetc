@@ -14,7 +14,7 @@ license = {file = "LICENSE"}
 dynamic = ["version"]
 requires-python = ">= 3.7"
 dependencies = [
-    "skycalc_cli>=1.4",
+    "skycalc_cli>=1.5",
     "scipy",
     "astropy",
     "numpy>=2.0"

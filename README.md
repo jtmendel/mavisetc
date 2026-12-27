@@ -17,7 +17,7 @@ python -m pip install .
 ```
 As well as Numpy and Scipy, you will need to have the following Python modules installed
 * [astropy](http://www.astropy.org/) - Python tools for astronomy.
-* [skycalc_cli](https://www.eso.org/observing/etc/doc/skycalc/helpskycalccli.html) - The command line interface to ESO's advance sky model.
+* [skycalc_cli](https://www.eso.org/observing/etc/doc/skycalc/helpskycalccli.html) (1.5 or newer) - The command line interface to ESO's advanced sky model.
 
 # Contents
 * Description coming soon, I promise!
